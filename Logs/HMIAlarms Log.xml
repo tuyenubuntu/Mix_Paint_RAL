@@ -1,0 +1,7 @@
+<?xml version="1.0" standalone="no"?>
+<?xml-stylesheet type='text/xsl' href='MassDataHandlerLogFile.xsl'?>
+<LogFile titleName="HMIAlarms Log.xml" projectName="G:\My Drive\UTE_Lectures\SCADA\Mix_Paint_RAL\HMIAlarms.xlsx" typeText="Type" messageText="Message" timeText="Time">
+  <LogEntry type="Information" dateTime="11:06:03 AM">
+    <Message>Import finished: 16 discrete alarms; 6 analog alarms</Message>
+  </LogEntry>
+</LogFile>

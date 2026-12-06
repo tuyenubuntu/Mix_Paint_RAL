@@ -2,10 +2,10 @@
 <DownloadTask>
   <ProjectInfo
     DeviceVersion="16.0.0.0"
-    CreationTime="2026-12-05 16:55:37 (UTC)"
+    CreationTime="2026-12-06 15:21:32 (UTC)"
     Runtime="COLORADO"
-    RtProjectName="Scada_He_thong_tron_son.PC-System_1[SIMATIC PC station - WinCC RT Advanced]"
-    RtProjectFolderName="Scada_He_thong_tron_son.PC-System_1[SIMATIC PC station - WinCC RT Advanced]"
+    RtProjectName="Mix_Paint_RAL.PC-System_1[SIMATIC PC station - WinCC RT Advanced]"
+    RtProjectFolderName="Mix_Paint_RAL.PC-System_1[SIMATIC PC station - WinCC RT Advanced]"
     DeviceType="PC-OP"
     DisplayOrientation="0"
     RTReleaseNo="16.0.0.0"
