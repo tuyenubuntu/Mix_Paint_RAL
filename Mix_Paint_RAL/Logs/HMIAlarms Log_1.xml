@@ -1,0 +1,31 @@
+<?xml version="1.0" standalone="no"?>
+<?xml-stylesheet type='text/xsl' href='MassDataHandlerLogFile.xsl'?>
+<LogFile titleName="HMIAlarms Log_1.xml" projectName="G:\My Drive\UTE_Lectures\SCADA\Mix_Paint_RAL\HMIAlarms.xlsx" typeText="Type" messageText="Message" timeText="Time">
+  <LogEntry type="Warning" dateTime="11:13:37 AM">
+    <Message>Alarm number 1: Alarm name LOW LEVEL 1 is not unique. Name is changed to LOW LEVEL 1_1. (worksheet 'DiscreteAlarms', column 'Name', row 2).</Message>
+  </LogEntry>
+  <LogEntry type="Warning" dateTime="11:13:37 AM">
+    <Message>Alarm number 2: Alarm name LOW LEVEL 2 is not unique. Name is changed to LOW LEVEL 2_1. (worksheet 'DiscreteAlarms', column 'Name', row 3).</Message>
+  </LogEntry>
+  <LogEntry type="Warning" dateTime="11:13:37 AM">
+    <Message>Alarm number 3: Alarm name LOW LEVEL 3 is not unique. Name is changed to LOW LEVEL 3_1. (worksheet 'DiscreteAlarms', column 'Name', row 4).</Message>
+  </LogEntry>
+  <LogEntry type="Warning" dateTime="11:13:37 AM">
+    <Message>Alarm number 4: Alarm name LOW LEVEL 4 is not unique. Name is changed to LOW LEVEL 4_1. (worksheet 'DiscreteAlarms', column 'Name', row 5).</Message>
+  </LogEntry>
+  <LogEntry type="Warning" dateTime="11:13:37 AM">
+    <Message>Alarm number 5: Alarm name LOW LEVEL 5 is not unique. Name is changed to LOW LEVEL 5_1. (worksheet 'DiscreteAlarms', column 'Name', row 6).</Message>
+  </LogEntry>
+  <LogEntry type="Warning" dateTime="11:13:37 AM">
+    <Message>Alarm number 6: Alarm name LOW LEVEL 6 is not unique. Name is changed to LOW LEVEL 6_1. (worksheet 'DiscreteAlarms', column 'Name', row 7).</Message>
+  </LogEntry>
+  <LogEntry type="Warning" dateTime="11:13:37 AM">
+    <Message>Alarm number 7: Alarm name HIGH LEVEL is not unique. Name is changed to HIGH LEVEL_1. (worksheet 'DiscreteAlarms', column 'Name', row 8).</Message>
+  </LogEntry>
+  <LogEntry type="Warning" dateTime="11:13:37 AM">
+    <Message>Alarm number 8: Alarm name OVERFLOW WARNING is not unique. Name is changed to OVERFLOW WARNING_1. (worksheet 'DiscreteAlarms', column 'Name', row 9).</Message>
+  </LogEntry>
+  <LogEntry type="Information" dateTime="11:13:37 AM">
+    <Message>Import finished: 16 discrete alarms; 6 analog alarms</Message>
+  </LogEntry>
+</LogFile>
