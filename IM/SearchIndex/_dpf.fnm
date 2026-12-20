@@ -1,22 +1,0 @@
-þÿÿÿÙ###id###VisulizationRootBrowsableId###TargetIdNameDisplayName-###SearchableNonTechnicalFieldNamesOfDocument###ParentIds###ImmediateParentId###ReferenceFieldIds###SearchFilterIdsTitleLanguageVersionConstant nameEvent class###UpdatableParentIdInterfaceMember_NameInterfaceMember_DatatypeInterfaceMember_ValueInterfaceMember_CommentNetwork titleLADFBD CodeNetwork commentSCL CodeInstance DBCommentDatatypeAddressValueAcknowledgementGroupTextInvalidAttempts	ValidDaysWarningDaysGenerationsMinNumPsswd
-ServerName
-PortNumberWindowsDomainStationNamePartnerNameNodeNameAcknowledgementModelIdEmailAddressAcknowledgedText
-ComingText	GoingTextCommonAlarmClass
-TriggerTag
-AlarmClassDelayTimeUnitHysteresisMode	AlarmText	LimitMode
-LimitValueAcknowledgementBitAddressPlcAcknowledgementBitAddressTriggerBitAddress	CycleUnit	CycleTimeNumber	ShortName
-LogoutTime	BackColor	GridColorBackFillStyleBorderColor	EdgeStyleFlashingLayerBorderBackColorFirstGradientColor
-FocusColorFont	ForeColorHorizontalAlignmentHorizontalPictureAlignmentMiddleGradientColorModePictureAutoSizingSecondGradientColorTextOffTextOnTextOrientationVerticalAlignmentVerticalPictureAlignment	Functions	DialColorNeedleBorderColorNeedleColorNeedleFillStyleNumberStyle
-TicksColor	TickStyleAdaptPicture
-AutoSizingPictureTransparentColorTextAlarmSourceButtonBackColorButtonBackFillStyleButtonBarStyleButtonBorderBackColorButtonBorderColorButtonEdgeStyleButtonFirstGradientColorButtonMiddleGradientColorButtonSecondGradientColorColumnTextAckGroupColumnTextAlarmStateColumnTextAlarmTextColumnTextClassNameColumnTextDateColumnTextDeviceColumnTextDiagnosableColumnTextNumberColumnTextTime
-FilterTextGridlineColorSelectionBackColorSelectionForeColorSortByTimeDirectionTableBackColorTableEvenRowBackColor	TableFontTableForeColorTableHeaderBackColorTableHeaderBackFillStyleTableHeaderBorderBackColorTableHeaderBorderColorTableHeaderEdgeStyleTableHeaderFirstGradientColorTableHeaderFontTableHeaderForeColorTableHeaderMiddleGradientColorTableHeaderSecondGradientColorViewTypeAboveUpperLimitColorBelowLowerLimitColor
-BlinkColorFillColorModeFlipRotationUITypeEditorBitPositionUITypeEditorTagExpressionRangeFromToUITypeEditorStartvalueUITypeEditorEndvalue
-DataFormatFormatPatternProcessValueUnitPropertyNameTagValueForPropertyTagPageLineEndShapeStyleColorEndStyle	FillStyle
-StartStyleStyleGridlineAxisGridlineFillColorGridlineStyleHelpText
-RulerColor
-ScaleColorTableGridlineColorTimeAxisModeTimeAxisSideAlarmLowerLimitColorAlarmUpperLimitColorBarBackColorBarEdgeStyleBarOrientationScalePositionSegmentColoringWarningLowerLimitColorWarningUpperLimitColorDataTypeTagAddressPanelInfoAddressAccessModeAcquisitionTriggerModeAcquisitionCycleConfirmationTypeCoding
-ConnectionPlcNameControllerTagLimitHighConstantLimitHighLowConstantLimitLowHighConstantLimitLowConstant	JobNumber
-StartValueAuthorFamilyUser-defined IDScrollbarBackgroundColorScrollbarForegroundColorCaptionColorCaptionFontCaptionTextInnerBackColorOffInnerBackColorOnSwitchOrientation
-LineColor1
-LineColor2OperatableAreaColor
-Visibility###ReconstitutionDataIDAssociatedCultureFieldIdAssociatedProjectVersion!AssociatedIndexDataVersionFieldId,AssociatedTechnicalFieldNamesHashCodeFieldId-AssociatedTechnicalFieldContentVersionFieldIdIndexAtomStore
