@@ -2,7 +2,7 @@
 <DownloadTask>
   <ProjectInfo
     DeviceVersion="16.0.0.0"
-    CreationTime="2026-12-26 06:58:50 (UTC)"
+    CreationTime="2026-12-27 07:10:12 (UTC)"
     Runtime="COLORADO"
     RtProjectName="Mix_Paint_RAL.PC-System_1[SIMATIC PC station - WinCC RT Advanced]"
     RtProjectFolderName="Mix_Paint_RAL.PC-System_1[SIMATIC PC station - WinCC RT Advanced]"
@@ -21,5 +21,5 @@
   <FullDownload>pdata.tfz</FullDownload>
   <FullDownload>ProjectSettings.hsf</FullDownload>
   <License
-    type="WCRT011600">WinCC RT Advanced (128)</License>
+    type="WCRT021600">WinCC RT Advanced (512)</License>
 </DownloadTask>
